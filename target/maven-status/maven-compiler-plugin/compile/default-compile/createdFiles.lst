@@ -1,0 +1,12 @@
+base\BasePage.class
+factory\BrowserFactory.class
+listeners\ReportListener.class
+base\BaseClass.class
+pages\DashBoardPage.class
+pages\LoginPage.class
+factory\DataProviderFactory.class
+pages\RegistrationPage.class
+helper\DataProviders.class
+helper\ExcelReader.class
+helper\ConfigReader.class
+helper\Utility.class
